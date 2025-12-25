@@ -1,4 +1,4 @@
-# CodeStorm 2024 - Hackathon Event Website
+# CodeStorm 2026 - Hackathon Event Website
 
 A premium, full-stack MERN application for managing hackathon events, built with a focus on modern UI/UX, glassmorphism, and smooth animations.
 
